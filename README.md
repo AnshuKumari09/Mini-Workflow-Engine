@@ -8,7 +8,7 @@ A small task workflow app. Create tasks, move them through statuses, filter and 
 
 ## Quick start
 
-Requires Node.js 20 or newer.
+Requires **Node.js 22 or newer** (check with `node -v`). `server/.npmrc` sets `ignore-scripts=true` because `better-sqlite3` ships prebuilt binaries, so no C++ build tools are needed.
 
 ```bash
 # Terminal 1: API on http://localhost:3000
